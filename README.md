@@ -7,15 +7,15 @@ StratForge C9 turns GRID-format League of Legends and VALORANT match telemetry i
 Built for the **Cloud9 x JetBrains: Sky's The Limit Hackathon 2026**.
 
 - **Live Interactive Workbench:** https://stratforge.gilbertcv.com
-- **Demo Video (1080p HD):** https://youtu.be/X3xI732jsD0
+- **Demo Video (1080p HD):** https://youtu.be/FmmF3TliJxc
 
-![StratForge C9 Architecture](docs/images/architecture.svg)
+![StratForge C9 Championship Coaching Booth](docs/images/01-cover.jpg)
 
-### Screenshots
+### Visual Overview
 
-| League of Legends Live Draft | Automated GRID Scouting Report | VCT Americas VALORANT Telemetry |
+| Championship Coaching Booth | Live Draft & Scouting Desk | GRID Telemetry Architecture |
 | :---: | :---: | :---: |
-| ![StratForge LoL Draft](docs/images/01-live-draft-lol.png) | ![StratForge Scouting Report](docs/images/02-scouting-report.png) | ![StratForge VALORANT](docs/images/03-valorant-vct-americas.png) |
+| ![StratForge Coaching Booth](docs/images/01-cover.jpg) | ![StratForge Tactical Strategy Desk](docs/images/02-workflow.jpg) | ![StratForge Architecture Diorama](docs/images/03-architecture.jpg) |
 
 ---
 
