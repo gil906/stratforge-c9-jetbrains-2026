@@ -2,6 +2,10 @@
 
 **Tagline:** AI-powered Assistant Coach, Live Draft Win-Probability Simulator, and Automated GRID Scouting Workbench for Cloud9 League of Legends & VALORANT.
 
+- **Live Interactive Workbench:** https://stratforge.gilbertcv.com
+- **Demo Video (1080p HD):** https://youtu.be/X3xI732jsD0
+- **GitHub Repository:** https://github.com/gil906/stratforge-c9-jetbrains-2026
+
 ---
 
 ## Inspiration
