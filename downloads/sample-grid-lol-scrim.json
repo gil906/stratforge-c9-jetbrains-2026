@@ -1,0 +1,121 @@
+{
+  "schemaVersion": "grid-series-state/2.1",
+  "seriesId": "grid-lol-2026-scrim-c9-g2-custom",
+  "title": "lol",
+  "tournament": "International Bootcamp Scrim Block (Custom GRID Export)",
+  "patch": "16.8",
+  "format": "Bo1",
+  "startedAt": "2026-08-02T17:30:00Z",
+  "teams": [
+    {
+      "id": "c9-lol",
+      "name": "Cloud9",
+      "tag": "C9",
+      "region": "NA",
+      "players": [
+        {"id": "c9-top", "handle": "Thanatos", "role": "Top"},
+        {"id": "c9-jgl", "handle": "Blaber", "role": "Jungle"},
+        {"id": "c9-mid", "handle": "Loki", "role": "Mid"},
+        {"id": "c9-bot", "handle": "Zven", "role": "Bot"},
+        {"id": "c9-sup", "handle": "Vulcan", "role": "Support"}
+      ]
+    },
+    {
+      "id": "g2-lol",
+      "name": "G2 Esports",
+      "tag": "G2",
+      "region": "EMEA",
+      "players": [
+        {"id": "g2-top", "handle": "BrokenBlade", "role": "Top"},
+        {"id": "g2-jgl", "handle": "SkewMond", "role": "Jungle"},
+        {"id": "g2-mid", "handle": "Caps", "role": "Mid"},
+        {"id": "g2-bot", "handle": "Hans Sama", "role": "Bot"},
+        {"id": "g2-sup", "handle": "Labrov", "role": "Support"}
+      ]
+    }
+  ],
+  "games": [
+    {
+      "gameId": "grid-lol-2026-scrim-c9-g2-custom-g1",
+      "sequenceNumber": 1,
+      "mapName": "Summoner's Rift",
+      "durationSeconds": 1890,
+      "blueSideTeamId": "g2-lol",
+      "redSideTeamId": "c9-lol",
+      "winnerTeamId": "c9-lol",
+      "draftActions": [
+        {"sequenceNumber": 1, "type": "ban", "teamId": "g2-lol", "draftable": "Rumble", "role": "Top"},
+        {"sequenceNumber": 2, "type": "ban", "teamId": "c9-lol", "draftable": "Draven", "role": "Bot"},
+        {"sequenceNumber": 3, "type": "ban", "teamId": "g2-lol", "draftable": "Vi", "role": "Jungle"},
+        {"sequenceNumber": 4, "type": "ban", "teamId": "c9-lol", "draftable": "Maokai", "role": "Jungle"},
+        {"sequenceNumber": 5, "type": "pick", "teamId": "g2-lol", "draftable": "Skarner", "role": "Jungle"},
+        {"sequenceNumber": 6, "type": "pick", "teamId": "c9-lol", "draftable": "Orianna", "role": "Mid"},
+        {"sequenceNumber": 7, "type": "pick", "teamId": "c9-lol", "draftable": "Xin Zhao", "role": "Jungle"},
+        {"sequenceNumber": 8, "type": "pick", "teamId": "g2-lol", "draftable": "Tristana", "role": "Mid"},
+        {"sequenceNumber": 9, "type": "pick", "teamId": "g2-lol", "draftable": "Varus", "role": "Bot"},
+        {"sequenceNumber": 10, "type": "pick", "teamId": "c9-lol", "draftable": "Ashe", "role": "Bot"},
+        {"sequenceNumber": 11, "type": "pick", "teamId": "c9-lol", "draftable": "Braum", "role": "Support"},
+        {"sequenceNumber": 12, "type": "pick", "teamId": "g2-lol", "draftable": "Rakan", "role": "Support"},
+        {"sequenceNumber": 13, "type": "pick", "teamId": "g2-lol", "draftable": "K'Sante", "role": "Top"},
+        {"sequenceNumber": 14, "type": "pick", "teamId": "c9-lol", "draftable": "Gnar", "role": "Top"}
+      ],
+      "teamStats": {
+        "c9-lol": {
+          "side": "red",
+          "kills": 16,
+          "deaths": 11,
+          "goldAt10": 16720,
+          "goldAt15": 25940,
+          "goldDiffAt10": 410,
+          "goldDiffAt15": 1350,
+          "firstBlood": true,
+          "firstBloodTimeSec": 225,
+          "firstBloodLane": "Mid",
+          "junglePathStart": "Bot-to-Top",
+          "voidgrubs": 5,
+          "dragons": 3,
+          "heralds": 1,
+          "barons": 1,
+          "turrets": 9,
+          "visionScorePerMin": 3.48
+        },
+        "g2-lol": {
+          "side": "blue",
+          "kills": 11,
+          "deaths": 16,
+          "goldAt10": 16310,
+          "goldAt15": 24590,
+          "goldDiffAt10": -410,
+          "goldDiffAt15": -1350,
+          "firstBlood": false,
+          "firstBloodTimeSec": null,
+          "firstBloodLane": "Mid",
+          "junglePathStart": "Top-to-Bot",
+          "voidgrubs": 1,
+          "dragons": 1,
+          "heralds": 0,
+          "barons": 0,
+          "turrets": 4,
+          "visionScorePerMin": 3.31
+        }
+      },
+      "playerStats": [
+        {"playerId": "c9-top", "handle": "Thanatos", "teamId": "c9-lol", "role": "Top", "champion": "Gnar", "kills": 3, "deaths": 2, "assists": 8, "csPerMin": 8.8, "damageShare": 0.22, "goldDiffAt15": 360},
+        {"playerId": "c9-jgl", "handle": "Blaber", "teamId": "c9-lol", "role": "Jungle", "champion": "Xin Zhao", "kills": 4, "deaths": 3, "assists": 10, "csPerMin": 6.4, "damageShare": 0.16, "goldDiffAt15": 420},
+        {"playerId": "c9-mid", "handle": "Loki", "teamId": "c9-lol", "role": "Mid", "champion": "Orianna", "kills": 5, "deaths": 2, "assists": 9, "csPerMin": 9.2, "damageShare": 0.30, "goldDiffAt15": 350},
+        {"playerId": "c9-bot", "handle": "Zven", "teamId": "c9-lol", "role": "Bot", "champion": "Ashe", "kills": 4, "deaths": 2, "assists": 10, "csPerMin": 9.4, "damageShare": 0.25, "goldDiffAt15": 190},
+        {"playerId": "c9-sup", "handle": "Vulcan", "teamId": "c9-lol", "role": "Support", "champion": "Braum", "kills": 0, "deaths": 2, "assists": 14, "csPerMin": 1.1, "damageShare": 0.07, "goldDiffAt15": 30},
+        {"playerId": "g2-top", "handle": "BrokenBlade", "teamId": "g2-lol", "role": "Top", "champion": "K'Sante", "kills": 2, "deaths": 3, "assists": 5, "csPerMin": 8.1, "damageShare": 0.17, "goldDiffAt15": -360},
+        {"playerId": "g2-jgl", "handle": "SkewMond", "teamId": "g2-lol", "role": "Jungle", "champion": "Skarner", "kills": 2, "deaths": 3, "assists": 7, "csPerMin": 6.0, "damageShare": 0.15, "goldDiffAt15": -420},
+        {"playerId": "g2-mid", "handle": "Caps", "teamId": "g2-lol", "role": "Mid", "champion": "Tristana", "kills": 4, "deaths": 4, "assists": 3, "csPerMin": 9.0, "damageShare": 0.31, "goldDiffAt15": -350},
+        {"playerId": "g2-bot", "handle": "Hans Sama", "teamId": "g2-lol", "role": "Bot", "champion": "Varus", "kills": 3, "deaths": 3, "assists": 4, "csPerMin": 9.1, "damageShare": 0.30, "goldDiffAt15": -190},
+        {"playerId": "g2-sup", "handle": "Labrov", "teamId": "g2-lol", "role": "Support", "champion": "Rakan", "kills": 0, "deaths": 3, "assists": 8, "csPerMin": 1.0, "damageShare": 0.07, "goldDiffAt15": -30}
+      ],
+      "events": [
+        {"gameTimeSec": 225, "type": "first-blood", "teamId": "c9-lol", "actor": "Blaber", "champion": "Xin Zhao", "target": "Caps", "location": "Mid-Lane", "winProbDelta": 5.4, "note": "Xin Zhao ball-delivery gank punishes Caps aggressive level-3 Rocket Jump."},
+        {"gameTimeSec": 1245, "type": "teamfight-swing", "teamId": "g2-lol", "actor": "Labrov", "champion": "Rakan", "location": "Dragon-Pit", "winProbDelta": -6.9, "note": "G2 steals 3rd Drake off Rakan flash engage before C9 finishes pit vision sweep."},
+        {"gameTimeSec": 1610, "type": "baron-slain", "teamId": "c9-lol", "actor": "Loki", "champion": "Orianna", "location": "Baron-Pit", "winProbDelta": 10.6, "note": "Four-man Shockwave on Xin Zhao dive wipes G2 backline and secures Baron."}
+      ]
+    }
+  ]
+}

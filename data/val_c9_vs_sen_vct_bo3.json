@@ -1,0 +1,258 @@
+{
+  "schemaVersion": "grid-series-state/2.1",
+  "seriesId": "grid-val-2026-vct-c9-sen-01",
+  "title": "valorant",
+  "tournament": "VCT Americas 2026 Stage 2 — Playoffs Semifinal",
+  "patch": "10.04",
+  "format": "Bo3",
+  "startedAt": "2026-07-19T22:00:00Z",
+  "teams": [
+    {
+      "id": "c9-val",
+      "name": "Cloud9",
+      "tag": "C9",
+      "region": "Americas",
+      "players": [
+        {"id": "c9v-1", "handle": "OXY", "role": "Duelist"},
+        {"id": "c9v-2", "handle": "Xeppaa", "role": "Initiator"},
+        {"id": "c9v-3", "handle": "v1c", "role": "Controller"},
+        {"id": "c9v-4", "handle": "mitch", "role": "Sentinel"},
+        {"id": "c9v-5", "handle": "neT", "role": "Sentinel"}
+      ]
+    },
+    {
+      "id": "sen-val",
+      "name": "Sentinels",
+      "tag": "SEN",
+      "region": "Americas",
+      "players": [
+        {"id": "senv-1", "handle": "zekken", "role": "Duelist"},
+        {"id": "senv-2", "handle": "N4RRATE", "role": "Initiator"},
+        {"id": "senv-3", "handle": "bang", "role": "Controller"},
+        {"id": "senv-4", "handle": "johnqt", "role": "Sentinel"},
+        {"id": "senv-5", "handle": "Zellsis", "role": "Initiator"}
+      ]
+    }
+  ],
+  "games": [
+    {
+      "gameId": "grid-val-2026-vct-c9-sen-01-m1",
+      "sequenceNumber": 1,
+      "mapName": "Ascent",
+      "durationSeconds": 2580,
+      "attackStartTeamId": "sen-val",
+      "defenseStartTeamId": "c9-val",
+      "winnerTeamId": "c9-val",
+      "score": {"c9-val": 13, "sen-val": 9},
+      "draftActions": [
+        {"sequenceNumber": 1, "type": "ban", "teamId": "c9-val", "draftable": "Abyss", "role": "Map"},
+        {"sequenceNumber": 2, "type": "ban", "teamId": "sen-val", "draftable": "Bind", "role": "Map"},
+        {"sequenceNumber": 3, "type": "pick", "teamId": "c9-val", "draftable": "Jett", "role": "Duelist"},
+        {"sequenceNumber": 4, "type": "pick", "teamId": "c9-val", "draftable": "Sova", "role": "Initiator"},
+        {"sequenceNumber": 5, "type": "pick", "teamId": "c9-val", "draftable": "Omen", "role": "Controller"},
+        {"sequenceNumber": 6, "type": "pick", "teamId": "c9-val", "draftable": "Killjoy", "role": "Sentinel"},
+        {"sequenceNumber": 7, "type": "pick", "teamId": "c9-val", "draftable": "KAY/O", "role": "Initiator"},
+        {"sequenceNumber": 8, "type": "pick", "teamId": "sen-val", "draftable": "Jett", "role": "Duelist"},
+        {"sequenceNumber": 9, "type": "pick", "teamId": "sen-val", "draftable": "Sova", "role": "Initiator"},
+        {"sequenceNumber": 10, "type": "pick", "teamId": "sen-val", "draftable": "Omen", "role": "Controller"},
+        {"sequenceNumber": 11, "type": "pick", "teamId": "sen-val", "draftable": "Cypher", "role": "Sentinel"},
+        {"sequenceNumber": 12, "type": "pick", "teamId": "sen-val", "draftable": "KAY/O", "role": "Initiator"}
+      ],
+      "teamStats": {
+        "c9-val": {
+          "roundsWon": 13,
+          "roundsLost": 9,
+          "attackRoundsWon": 6,
+          "defenseRoundsWon": 7,
+          "pistolWins": 2,
+          "pistolTotal": 2,
+          "forceBuyConversions": 2,
+          "forceBuyAttempts": 3,
+          "ecoConversions": 1,
+          "ecoAttempts": 3,
+          "firstBloods": 13,
+          "firstBloodConversionRate": 0.77,
+          "sitePreference": {"A": 0.56, "B": 0.44},
+          "avgLoadoutValue": 3980
+        },
+        "sen-val": {
+          "roundsWon": 9,
+          "roundsLost": 13,
+          "attackRoundsWon": 5,
+          "defenseRoundsWon": 4,
+          "pistolWins": 0,
+          "pistolTotal": 2,
+          "forceBuyConversions": 2,
+          "forceBuyAttempts": 4,
+          "ecoConversions": 0,
+          "ecoAttempts": 4,
+          "firstBloods": 9,
+          "firstBloodConversionRate": 0.67,
+          "sitePreference": {"A": 0.67, "B": 0.33},
+          "avgLoadoutValue": 3620
+        }
+      },
+      "playerStats": [
+        {"playerId": "c9v-1", "handle": "OXY", "teamId": "c9-val", "role": "Duelist", "agent": "Jett", "kills": 23, "deaths": 14, "assists": 4, "acs": 284, "kast": 0.77, "firstKills": 6},
+        {"playerId": "c9v-2", "handle": "Xeppaa", "teamId": "c9-val", "role": "Initiator", "agent": "KAY/O", "kills": 16, "deaths": 13, "assists": 11, "acs": 212, "kast": 0.82, "firstKills": 2},
+        {"playerId": "c9v-3", "handle": "v1c", "teamId": "c9-val", "role": "Controller", "agent": "Omen", "kills": 15, "deaths": 13, "assists": 9, "acs": 198, "kast": 0.77, "firstKills": 2},
+        {"playerId": "c9v-4", "handle": "mitch", "teamId": "c9-val", "role": "Initiator", "agent": "Sova", "kills": 14, "deaths": 14, "assists": 8, "acs": 186, "kast": 0.73, "firstKills": 2},
+        {"playerId": "c9v-5", "handle": "neT", "teamId": "c9-val", "role": "Sentinel", "agent": "Killjoy", "kills": 13, "deaths": 12, "assists": 5, "acs": 179, "kast": 0.77, "firstKills": 1},
+        {"playerId": "senv-1", "handle": "zekken", "teamId": "sen-val", "role": "Duelist", "agent": "Jett", "kills": 19, "deaths": 17, "assists": 3, "acs": 248, "kast": 0.68, "firstKills": 5},
+        {"playerId": "senv-2", "handle": "N4RRATE", "teamId": "sen-val", "role": "Initiator", "agent": "Sova", "kills": 14, "deaths": 16, "assists": 6, "acs": 196, "kast": 0.68, "firstKills": 1},
+        {"playerId": "senv-3", "handle": "bang", "teamId": "sen-val", "role": "Controller", "agent": "Omen", "kills": 12, "deaths": 16, "assists": 7, "acs": 171, "kast": 0.64, "firstKills": 1},
+        {"playerId": "senv-4", "handle": "johnqt", "teamId": "sen-val", "role": "Sentinel", "agent": "Cypher", "kills": 11, "deaths": 15, "assists": 4, "acs": 162, "kast": 0.68, "firstKills": 1},
+        {"playerId": "senv-5", "handle": "Zellsis", "teamId": "sen-val", "role": "Initiator", "agent": "KAY/O", "kills": 10, "deaths": 17, "assists": 9, "acs": 158, "kast": 0.68, "firstKills": 1}
+      ],
+      "events": [
+        {"gameTimeSec": 215, "roundNumber": 2, "type": "economy-force-win", "teamId": "sen-val", "actor": "zekken", "agent": "Jett", "location": "Ascent-A-Main", "winProbDelta": -7.2, "note": "Sentinels immediately force-buy Stinger/Sheriff after Pistol loss and burst A-Main before C9 utility resets."},
+        {"gameTimeSec": 1140, "roundNumber": 11, "type": "site-exec-counter", "teamId": "c9-val", "actor": "Xeppaa", "agent": "KAY/O", "location": "Ascent-A-Tree", "winProbDelta": 6.8, "note": "Xeppaa ZERO/point knife catches SEN 4-man A-Main crunch at 1:18, stalling execute until Killjoy Lockdown."},
+        {"gameTimeSec": 1545, "roundNumber": 15, "type": "bonus-conversion", "teamId": "c9-val", "actor": "OXY", "agent": "Jett", "location": "Ascent-B-Market", "winProbDelta": 9.5, "note": "OXY wins 1v2 post-plant on bonus Spectre against SEN full buy, breaking Sentinels economy to 1900 credits."}
+      ]
+    },
+    {
+      "gameId": "grid-val-2026-vct-c9-sen-01-m2",
+      "sequenceNumber": 2,
+      "mapName": "Lotus",
+      "durationSeconds": 2740,
+      "attackStartTeamId": "c9-val",
+      "defenseStartTeamId": "sen-val",
+      "winnerTeamId": "sen-val",
+      "score": {"c9-val": 11, "sen-val": 13},
+      "draftActions": [
+        {"sequenceNumber": 1, "type": "pick", "teamId": "c9-val", "draftable": "Raze", "role": "Duelist"},
+        {"sequenceNumber": 2, "type": "pick", "teamId": "c9-val", "draftable": "Fade", "role": "Initiator"},
+        {"sequenceNumber": 3, "type": "pick", "teamId": "c9-val", "draftable": "Omen", "role": "Controller"},
+        {"sequenceNumber": 4, "type": "pick", "teamId": "c9-val", "draftable": "Viper", "role": "Controller"},
+        {"sequenceNumber": 5, "type": "pick", "teamId": "c9-val", "draftable": "Killjoy", "role": "Sentinel"},
+        {"sequenceNumber": 6, "type": "pick", "teamId": "sen-val", "draftable": "Raze", "role": "Duelist"},
+        {"sequenceNumber": 7, "type": "pick", "teamId": "sen-val", "draftable": "Fade", "role": "Initiator"},
+        {"sequenceNumber": 8, "type": "pick", "teamId": "sen-val", "draftable": "Omen", "role": "Controller"},
+        {"sequenceNumber": 9, "type": "pick", "teamId": "sen-val", "draftable": "Viper", "role": "Controller"},
+        {"sequenceNumber": 10, "type": "pick", "teamId": "sen-val", "draftable": "Cypher", "role": "Sentinel"}
+      ],
+      "teamStats": {
+        "c9-val": {
+          "roundsWon": 11,
+          "roundsLost": 13,
+          "attackRoundsWon": 6,
+          "defenseRoundsWon": 5,
+          "pistolWins": 1,
+          "pistolTotal": 2,
+          "forceBuyConversions": 1,
+          "forceBuyAttempts": 4,
+          "ecoConversions": 0,
+          "ecoAttempts": 3,
+          "firstBloods": 11,
+          "firstBloodConversionRate": 0.73,
+          "sitePreference": {"A": 0.42, "B": 0.25, "C": 0.33},
+          "avgLoadoutValue": 3740
+        },
+        "sen-val": {
+          "roundsWon": 13,
+          "roundsLost": 11,
+          "attackRoundsWon": 7,
+          "defenseRoundsWon": 6,
+          "pistolWins": 1,
+          "pistolTotal": 2,
+          "forceBuyConversions": 3,
+          "forceBuyAttempts": 4,
+          "ecoConversions": 1,
+          "ecoAttempts": 3,
+          "firstBloods": 13,
+          "firstBloodConversionRate": 0.77,
+          "sitePreference": {"A": 0.58, "B": 0.17, "C": 0.25},
+          "avgLoadoutValue": 3910
+        }
+      },
+      "playerStats": [
+        {"playerId": "c9v-1", "handle": "OXY", "teamId": "c9-val", "role": "Duelist", "agent": "Raze", "kills": 22, "deaths": 18, "assists": 5, "acs": 261, "kast": 0.71, "firstKills": 5},
+        {"playerId": "c9v-2", "handle": "Xeppaa", "teamId": "c9-val", "role": "Initiator", "agent": "Fade", "kills": 14, "deaths": 17, "assists": 10, "acs": 188, "kast": 0.75, "firstKills": 2},
+        {"playerId": "c9v-3", "handle": "v1c", "teamId": "c9-val", "role": "Controller", "agent": "Omen", "kills": 16, "deaths": 16, "assists": 8, "acs": 204, "kast": 0.75, "firstKills": 2},
+        {"playerId": "c9v-4", "handle": "mitch", "teamId": "c9-val", "role": "Controller", "agent": "Viper", "kills": 12, "deaths": 16, "assists": 9, "acs": 172, "kast": 0.71, "firstKills": 1},
+        {"playerId": "c9v-5", "handle": "neT", "teamId": "c9-val", "role": "Sentinel", "agent": "Killjoy", "kills": 13, "deaths": 16, "assists": 4, "acs": 169, "kast": 0.67, "firstKills": 1},
+        {"playerId": "senv-1", "handle": "zekken", "teamId": "sen-val", "role": "Duelist", "agent": "Raze", "kills": 24, "deaths": 16, "assists": 6, "acs": 289, "kast": 0.79, "firstKills": 6},
+        {"playerId": "senv-2", "handle": "N4RRATE", "teamId": "sen-val", "role": "Initiator", "agent": "Fade", "kills": 17, "deaths": 15, "assists": 11, "acs": 221, "kast": 0.83, "firstKills": 3},
+        {"playerId": "senv-3", "handle": "bang", "teamId": "sen-val", "role": "Controller", "agent": "Omen", "kills": 15, "deaths": 15, "assists": 9, "acs": 195, "kast": 0.75, "firstKills": 2},
+        {"playerId": "senv-4", "handle": "johnqt", "teamId": "sen-val", "role": "Sentinel", "agent": "Cypher", "kills": 14, "deaths": 15, "assists": 6, "acs": 184, "kast": 0.79, "firstKills": 1},
+        {"playerId": "senv-5", "handle": "Zellsis", "teamId": "sen-val", "role": "Controller", "agent": "Viper", "kills": 13, "deaths": 16, "assists": 8, "acs": 176, "kast": 0.75, "firstKills": 1}
+      ],
+      "events": [
+        {"gameTimeSec": 1420, "roundNumber": 14, "type": "economy-throw", "teamId": "c9-val", "actor": "v1c", "agent": "Omen", "location": "Lotus-A-Rubble", "winProbDelta": -8.9, "note": "C9 drops anti-eco to SEN Raze satchel + Judge stack in A-Rubble; SEN captures 58% A-site control on attack."},
+        {"gameTimeSec": 2380, "roundNumber": 22, "type": "clutch-swing", "teamId": "sen-val", "actor": "johnqt", "agent": "Cypher", "location": "Lotus-C-Mound", "winProbDelta": -9.7, "note": "johnqt lurks C-Mound late after faking A-Rubble door noise, picking off two rotating C9 defenders."}
+      ]
+    },
+    {
+      "gameId": "grid-val-2026-vct-c9-sen-01-m3",
+      "sequenceNumber": 3,
+      "mapName": "Haven",
+      "durationSeconds": 2410,
+      "attackStartTeamId": "c9-val",
+      "defenseStartTeamId": "sen-val",
+      "winnerTeamId": "c9-val",
+      "score": {"c9-val": 13, "sen-val": 8},
+      "draftActions": [
+        {"sequenceNumber": 1, "type": "pick", "teamId": "c9-val", "draftable": "Neon", "role": "Duelist"},
+        {"sequenceNumber": 2, "type": "pick", "teamId": "c9-val", "draftable": "Breach", "role": "Initiator"},
+        {"sequenceNumber": 3, "type": "pick", "teamId": "c9-val", "draftable": "Sova", "role": "Initiator"},
+        {"sequenceNumber": 4, "type": "pick", "teamId": "c9-val", "draftable": "Omen", "role": "Controller"},
+        {"sequenceNumber": 5, "type": "pick", "teamId": "c9-val", "draftable": "Cypher", "role": "Sentinel"},
+        {"sequenceNumber": 6, "type": "pick", "teamId": "sen-val", "draftable": "Jett", "role": "Duelist"},
+        {"sequenceNumber": 7, "type": "pick", "teamId": "sen-val", "draftable": "Sova", "role": "Initiator"},
+        {"sequenceNumber": 8, "type": "pick", "teamId": "sen-val", "draftable": "Breach", "role": "Initiator"},
+        {"sequenceNumber": 9, "type": "pick", "teamId": "sen-val", "draftable": "Omen", "role": "Controller"},
+        {"sequenceNumber": 10, "type": "pick", "teamId": "sen-val", "draftable": "Cypher", "role": "Sentinel"}
+      ],
+      "teamStats": {
+        "c9-val": {
+          "roundsWon": 13,
+          "roundsLost": 8,
+          "attackRoundsWon": 8,
+          "defenseRoundsWon": 5,
+          "pistolWins": 2,
+          "pistolTotal": 2,
+          "forceBuyConversions": 2,
+          "forceBuyAttempts": 3,
+          "ecoConversions": 1,
+          "ecoAttempts": 2,
+          "firstBloods": 14,
+          "firstBloodConversionRate": 0.79,
+          "sitePreference": {"A": 0.36, "B": 0.18, "C": 0.46},
+          "avgLoadoutValue": 4090
+        },
+        "sen-val": {
+          "roundsWon": 8,
+          "roundsLost": 13,
+          "attackRoundsWon": 4,
+          "defenseRoundsWon": 4,
+          "pistolWins": 0,
+          "pistolTotal": 2,
+          "forceBuyConversions": 1,
+          "forceBuyAttempts": 4,
+          "ecoConversions": 0,
+          "ecoAttempts": 4,
+          "firstBloods": 7,
+          "firstBloodConversionRate": 0.57,
+          "sitePreference": {"A": 0.55, "B": 0.15, "C": 0.30},
+          "avgLoadoutValue": 3510
+        }
+      },
+      "playerStats": [
+        {"playerId": "c9v-1", "handle": "OXY", "teamId": "c9-val", "role": "Duelist", "agent": "Neon", "kills": 25, "deaths": 13, "assists": 4, "acs": 312, "kast": 0.81, "firstKills": 7},
+        {"playerId": "c9v-2", "handle": "Xeppaa", "teamId": "c9-val", "role": "Initiator", "agent": "Breach", "kills": 15, "deaths": 12, "assists": 13, "acs": 218, "kast": 0.86, "firstKills": 2},
+        {"playerId": "c9v-3", "handle": "v1c", "teamId": "c9-val", "role": "Controller", "agent": "Omen", "kills": 14, "deaths": 12, "assists": 8, "acs": 191, "kast": 0.76, "firstKills": 2},
+        {"playerId": "c9v-4", "handle": "mitch", "teamId": "c9-val", "role": "Initiator", "agent": "Sova", "kills": 13, "deaths": 13, "assists": 7, "acs": 182, "kast": 0.76, "firstKills": 2},
+        {"playerId": "c9v-5", "handle": "neT", "teamId": "c9-val", "role": "Sentinel", "agent": "Cypher", "kills": 12, "deaths": 11, "assists": 5, "acs": 175, "kast": 0.81, "firstKills": 1},
+        {"playerId": "senv-1", "handle": "zekken", "teamId": "sen-val", "role": "Duelist", "agent": "Jett", "kills": 16, "deaths": 17, "assists": 2, "acs": 229, "kast": 0.62, "firstKills": 3},
+        {"playerId": "senv-2", "handle": "N4RRATE", "teamId": "sen-val", "role": "Initiator", "agent": "Sova", "kills": 13, "deaths": 15, "assists": 5, "acs": 188, "kast": 0.67, "firstKills": 1},
+        {"playerId": "senv-3", "handle": "bang", "teamId": "sen-val", "role": "Controller", "agent": "Omen", "kills": 11, "deaths": 16, "assists": 6, "acs": 165, "kast": 0.62, "firstKills": 1},
+        {"playerId": "senv-4", "handle": "johnqt", "teamId": "sen-val", "role": "Sentinel", "agent": "Cypher", "kills": 11, "deaths": 15, "assists": 4, "acs": 161, "kast": 0.67, "firstKills": 1},
+        {"playerId": "senv-5", "handle": "Zellsis", "teamId": "sen-val", "role": "Initiator", "agent": "Breach", "kills": 10, "deaths": 16, "assists": 7, "acs": 154, "kast": 0.62, "firstKills": 1}
+      ],
+      "events": [
+        {"gameTimeSec": 680, "roundNumber": 7, "type": "exec-combo", "teamId": "c9-val", "actor": "OXY", "agent": "Neon", "location": "Haven-C-Long", "winProbDelta": 8.4, "note": "Breach Fault Line + Neon High Gear slide breaks johnqt's Cypher C-Garage setup in 6 seconds."},
+        {"gameTimeSec": 1890, "roundNumber": 17, "type": "pistol-anti-force", "teamId": "c9-val", "actor": "neT", "agent": "Cypher", "location": "Haven-A-Short", "winProbDelta": 7.6, "note": "C9 anticipates Sentinels' recurring Round-14/17 Stinger force on A-Short, trapping zekken behind Cyber Cage."}
+      ]
+    }
+  ]
+}

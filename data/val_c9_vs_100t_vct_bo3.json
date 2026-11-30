@@ -1,0 +1,182 @@
+{
+  "schemaVersion": "grid-series-state/2.1",
+  "seriesId": "grid-val-2026-vct-c9-100t-02",
+  "title": "valorant",
+  "tournament": "VCT Americas 2026 Stage 2 — Group Omega",
+  "patch": "10.04",
+  "format": "Bo3",
+  "startedAt": "2026-07-11T20:00:00Z",
+  "teams": [
+    {
+      "id": "c9-val",
+      "name": "Cloud9",
+      "tag": "C9",
+      "region": "Americas",
+      "players": [
+        {"id": "c9v-1", "handle": "OXY", "role": "Duelist"},
+        {"id": "c9v-2", "handle": "Xeppaa", "role": "Initiator"},
+        {"id": "c9v-3", "handle": "v1c", "role": "Controller"},
+        {"id": "c9v-4", "handle": "mitch", "role": "Initiator"},
+        {"id": "c9v-5", "handle": "neT", "role": "Sentinel"}
+      ]
+    },
+    {
+      "id": "100t-val",
+      "name": "100 Thieves",
+      "tag": "100T",
+      "region": "Americas",
+      "players": [
+        {"id": "100t-1", "handle": "Cryocells", "role": "Duelist"},
+        {"id": "100t-2", "handle": "Asuna", "role": "Duelist"},
+        {"id": "100t-3", "handle": "eeiu", "role": "Initiator"},
+        {"id": "100t-4", "handle": "Boostio", "role": "Sentinel"},
+        {"id": "100t-5", "handle": "zander", "role": "Controller"}
+      ]
+    }
+  ],
+  "games": [
+    {
+      "gameId": "grid-val-2026-vct-c9-100t-02-m1",
+      "sequenceNumber": 1,
+      "mapName": "Bind",
+      "durationSeconds": 2490,
+      "attackStartTeamId": "100t-val",
+      "defenseStartTeamId": "c9-val",
+      "winnerTeamId": "100t-val",
+      "score": {"c9-val": 10, "100t-val": 13},
+      "draftActions": [
+        {"sequenceNumber": 1, "type": "pick", "teamId": "c9-val", "draftable": "Raze", "role": "Duelist"},
+        {"sequenceNumber": 2, "type": "pick", "teamId": "c9-val", "draftable": "Gekko", "role": "Initiator"},
+        {"sequenceNumber": 3, "type": "pick", "teamId": "c9-val", "draftable": "Brimstone", "role": "Controller"},
+        {"sequenceNumber": 4, "type": "pick", "teamId": "c9-val", "draftable": "Viper", "role": "Controller"},
+        {"sequenceNumber": 5, "type": "pick", "teamId": "c9-val", "draftable": "Skye", "role": "Initiator"},
+        {"sequenceNumber": 6, "type": "pick", "teamId": "100t-val", "draftable": "Raze", "role": "Duelist"},
+        {"sequenceNumber": 7, "type": "pick", "teamId": "100t-val", "draftable": "Brimstone", "role": "Controller"},
+        {"sequenceNumber": 8, "type": "pick", "teamId": "100t-val", "draftable": "Viper", "role": "Controller"},
+        {"sequenceNumber": 9, "type": "pick", "teamId": "100t-val", "draftable": "Fade", "role": "Initiator"},
+        {"sequenceNumber": 10, "type": "pick", "teamId": "100t-val", "draftable": "Gekko", "role": "Initiator"}
+      ],
+      "teamStats": {
+        "c9-val": {
+          "roundsWon": 10,
+          "roundsLost": 13,
+          "attackRoundsWon": 4,
+          "defenseRoundsWon": 6,
+          "pistolWins": 1,
+          "pistolTotal": 2,
+          "forceBuyConversions": 1,
+          "forceBuyAttempts": 3,
+          "ecoConversions": 0,
+          "ecoAttempts": 3,
+          "firstBloods": 10,
+          "firstBloodConversionRate": 0.70,
+          "sitePreference": {"A": 0.50, "B": 0.50},
+          "avgLoadoutValue": 3710
+        },
+        "100t-val": {
+          "roundsWon": 13,
+          "roundsLost": 10,
+          "attackRoundsWon": 7,
+          "defenseRoundsWon": 6,
+          "pistolWins": 1,
+          "pistolTotal": 2,
+          "forceBuyConversions": 2,
+          "forceBuyAttempts": 3,
+          "ecoConversions": 1,
+          "ecoAttempts": 2,
+          "firstBloods": 13,
+          "firstBloodConversionRate": 0.85,
+          "sitePreference": {"A": 0.35, "B": 0.65},
+          "avgLoadoutValue": 4020
+        }
+      },
+      "playerStats": [
+        {"playerId": "c9v-1", "handle": "OXY", "teamId": "c9-val", "role": "Duelist", "agent": "Raze", "kills": 20, "deaths": 17, "assists": 4, "acs": 252, "kast": 0.70, "firstKills": 5},
+        {"playerId": "c9v-2", "handle": "Xeppaa", "teamId": "c9-val", "role": "Initiator", "agent": "Gekko", "kills": 14, "deaths": 16, "assists": 8, "acs": 190, "kast": 0.74, "firstKills": 2},
+        {"playerId": "c9v-3", "handle": "v1c", "teamId": "c9-val", "role": "Controller", "agent": "Brimstone", "kills": 13, "deaths": 16, "assists": 9, "acs": 184, "kast": 0.70, "firstKills": 1},
+        {"playerId": "c9v-4", "handle": "mitch", "teamId": "c9-val", "role": "Initiator", "agent": "Skye", "kills": 12, "deaths": 15, "assists": 8, "acs": 170, "kast": 0.70, "firstKills": 1},
+        {"playerId": "c9v-5", "handle": "neT", "teamId": "c9-val", "role": "Controller", "agent": "Viper", "kills": 11, "deaths": 15, "assists": 6, "acs": 164, "kast": 0.70, "firstKills": 1},
+        {"playerId": "100t-1", "handle": "Cryocells", "teamId": "100t-val", "role": "Controller", "agent": "Brimstone", "kills": 21, "deaths": 13, "assists": 8, "acs": 265, "kast": 0.83, "firstKills": 4},
+        {"playerId": "100t-2", "handle": "Asuna", "teamId": "100t-val", "role": "Duelist", "agent": "Raze", "kills": 18, "deaths": 16, "assists": 7, "acs": 238, "kast": 0.78, "firstKills": 5},
+        {"playerId": "100t-3", "handle": "eeiu", "teamId": "100t-val", "role": "Initiator", "agent": "Fade", "kills": 15, "deaths": 13, "assists": 10, "acs": 205, "kast": 0.83, "firstKills": 2},
+        {"playerId": "100t-4", "handle": "Boostio", "teamId": "100t-val", "role": "Initiator", "agent": "Gekko", "kills": 13, "deaths": 14, "assists": 9, "acs": 182, "kast": 0.78, "firstKills": 1},
+        {"playerId": "100t-5", "handle": "zander", "teamId": "100t-val", "role": "Controller", "agent": "Viper", "kills": 12, "deaths": 14, "assists": 9, "acs": 174, "kast": 0.78, "firstKills": 1}
+      ],
+      "events": [
+        {"gameTimeSec": 890, "roundNumber": 9, "type": "exec-combo", "teamId": "100t-val", "actor": "Asuna", "agent": "Raze", "location": "Bind-B-Hookah", "winProbDelta": -7.8, "note": "100T defaults B-Long + Hookah split (65% B attack skew) using Fade Haunt + Paint Shells to clear B-Elbow."},
+        {"gameTimeSec": 2120, "roundNumber": 20, "type": "post-plant-stall", "teamId": "100t-val", "actor": "Cryocells", "agent": "Brimstone", "location": "Bind-B-Garden", "winProbDelta": -8.4, "note": "Cryocells Orbital Strike + Viper Snake Bite denies C9 retake with 11s left on Spike."}
+      ]
+    },
+    {
+      "gameId": "grid-val-2026-vct-c9-100t-02-m2",
+      "sequenceNumber": 2,
+      "mapName": "Split",
+      "durationSeconds": 2280,
+      "attackStartTeamId": "c9-val",
+      "defenseStartTeamId": "100t-val",
+      "winnerTeamId": "c9-val",
+      "score": {"c9-val": 13, "100t-val": 7},
+      "draftActions": [
+        {"sequenceNumber": 1, "type": "pick", "teamId": "c9-val", "draftable": "Raze", "role": "Duelist"},
+        {"sequenceNumber": 2, "type": "pick", "teamId": "c9-val", "draftable": "Skye", "role": "Initiator"},
+        {"sequenceNumber": 3, "type": "pick", "teamId": "c9-val", "draftable": "Omen", "role": "Controller"},
+        {"sequenceNumber": 4, "type": "pick", "teamId": "c9-val", "draftable": "Viper", "role": "Controller"},
+        {"sequenceNumber": 5, "type": "pick", "teamId": "c9-val", "draftable": "Cypher", "role": "Sentinel"},
+        {"sequenceNumber": 6, "type": "pick", "teamId": "100t-val", "draftable": "Raze", "role": "Duelist"},
+        {"sequenceNumber": 7, "type": "pick", "teamId": "100t-val", "draftable": "Fade", "role": "Initiator"},
+        {"sequenceNumber": 8, "type": "pick", "teamId": "100t-val", "draftable": "Omen", "role": "Controller"},
+        {"sequenceNumber": 9, "type": "pick", "teamId": "100t-val", "draftable": "Viper", "role": "Controller"},
+        {"sequenceNumber": 10, "type": "pick", "teamId": "100t-val", "draftable": "Cypher", "role": "Sentinel"}
+      ],
+      "teamStats": {
+        "c9-val": {
+          "roundsWon": 13,
+          "roundsLost": 7,
+          "attackRoundsWon": 7,
+          "defenseRoundsWon": 6,
+          "pistolWins": 2,
+          "pistolTotal": 2,
+          "forceBuyConversions": 2,
+          "forceBuyAttempts": 2,
+          "ecoConversions": 0,
+          "ecoAttempts": 2,
+          "firstBloods": 13,
+          "firstBloodConversionRate": 0.85,
+          "sitePreference": {"A": 0.45, "B": 0.55},
+          "avgLoadoutValue": 4120
+        },
+        "100t-val": {
+          "roundsWon": 7,
+          "roundsLost": 13,
+          "attackRoundsWon": 3,
+          "defenseRoundsWon": 4,
+          "pistolWins": 0,
+          "pistolTotal": 2,
+          "forceBuyConversions": 1,
+          "forceBuyAttempts": 3,
+          "ecoConversions": 0,
+          "ecoAttempts": 4,
+          "firstBloods": 7,
+          "firstBloodConversionRate": 0.57,
+          "sitePreference": {"A": 0.40, "B": 0.60},
+          "avgLoadoutValue": 3450
+        }
+      },
+      "playerStats": [
+        {"playerId": "c9v-1", "handle": "OXY", "teamId": "c9-val", "role": "Duelist", "agent": "Raze", "kills": 22, "deaths": 11, "assists": 4, "acs": 298, "kast": 0.85, "firstKills": 6},
+        {"playerId": "c9v-2", "handle": "Xeppaa", "teamId": "c9-val", "role": "Initiator", "agent": "Skye", "kills": 15, "deaths": 11, "assists": 10, "acs": 215, "kast": 0.85, "firstKills": 2},
+        {"playerId": "c9v-3", "handle": "v1c", "teamId": "c9-val", "role": "Controller", "agent": "Omen", "kills": 14, "deaths": 10, "assists": 9, "acs": 202, "kast": 0.80, "firstKills": 2},
+        {"playerId": "c9v-4", "handle": "mitch", "teamId": "c9-val", "role": "Controller", "agent": "Viper", "kills": 12, "deaths": 11, "assists": 7, "acs": 179, "kast": 0.80, "firstKills": 2},
+        {"playerId": "c9v-5", "handle": "neT", "teamId": "c9-val", "role": "Sentinel", "agent": "Cypher", "kills": 13, "deaths": 10, "assists": 4, "acs": 188, "kast": 0.85, "firstKills": 1},
+        {"playerId": "100t-1", "handle": "Cryocells", "teamId": "100t-val", "role": "Controller", "agent": "Omen", "kills": 14, "deaths": 15, "assists": 5, "acs": 196, "kast": 0.65, "firstKills": 2},
+        {"playerId": "100t-2", "handle": "Asuna", "teamId": "100t-val", "role": "Duelist", "agent": "Raze", "kills": 13, "deaths": 16, "assists": 3, "acs": 201, "kast": 0.60, "firstKills": 3},
+        {"playerId": "100t-3", "handle": "eeiu", "teamId": "100t-val", "role": "Initiator", "agent": "Fade", "kills": 10, "deaths": 15, "assists": 6, "acs": 162, "kast": 0.65, "firstKills": 1},
+        {"playerId": "100t-4", "handle": "Boostio", "teamId": "100t-val", "role": "Sentinel", "agent": "Cypher", "kills": 9, "deaths": 15, "assists": 3, "acs": 148, "kast": 0.60, "firstKills": 1},
+        {"playerId": "100t-5", "handle": "zander", "teamId": "100t-val", "role": "Controller", "agent": "Viper", "kills": 7, "deaths": 15, "assists": 5, "acs": 136, "kast": 0.60, "firstKills": 0}
+      ],
+      "events": [
+        {"gameTimeSec": 540, "roundNumber": 6, "type": "mid-control-play", "teamId": "c9-val", "actor": "OXY", "agent": "Raze", "location": "Split-Mid-Mail", "winProbDelta": 8.9, "note": "Skye Trailblazer + Omen Paranoia clears Mid-Mail in 4 seconds, isolating Boostio on B-Heaven."}
+      ]
+    }
+  ]
+}

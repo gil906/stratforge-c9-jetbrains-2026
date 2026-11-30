@@ -1,0 +1,214 @@
+{
+  "schemaVersion": "grid-series-state/2.1",
+  "seriesId": "grid-lol-2026-lcs-c9-fly-02",
+  "title": "lol",
+  "tournament": "LTA North 2026 Split 2 — Regular Season Week 7",
+  "patch": "16.8",
+  "format": "Bo3",
+  "startedAt": "2026-06-07T21:00:00Z",
+  "teams": [
+    {
+      "id": "c9-lol",
+      "name": "Cloud9",
+      "tag": "C9",
+      "region": "NA",
+      "players": [
+        {"id": "c9-top", "handle": "Thanatos", "role": "Top"},
+        {"id": "c9-jgl", "handle": "Blaber", "role": "Jungle"},
+        {"id": "c9-mid", "handle": "Loki", "role": "Mid"},
+        {"id": "c9-bot", "handle": "Zven", "role": "Bot"},
+        {"id": "c9-sup", "handle": "Vulcan", "role": "Support"}
+      ]
+    },
+    {
+      "id": "fly-lol",
+      "name": "FlyQuest",
+      "tag": "FLY",
+      "region": "NA",
+      "players": [
+        {"id": "fly-top", "handle": "Bwipo", "role": "Top"},
+        {"id": "fly-jgl", "handle": "Inspired", "role": "Jungle"},
+        {"id": "fly-mid", "handle": "Quad", "role": "Mid"},
+        {"id": "fly-bot", "handle": "Massu", "role": "Bot"},
+        {"id": "fly-sup", "handle": "Busio", "role": "Support"}
+      ]
+    }
+  ],
+  "games": [
+    {
+      "gameId": "grid-lol-2026-lcs-c9-fly-02-g1",
+      "sequenceNumber": 1,
+      "mapName": "Summoner's Rift",
+      "durationSeconds": 2240,
+      "blueSideTeamId": "fly-lol",
+      "redSideTeamId": "c9-lol",
+      "winnerTeamId": "fly-lol",
+      "draftActions": [
+        {"sequenceNumber": 1, "type": "ban", "teamId": "fly-lol", "draftable": "Rumble", "role": "Top"},
+        {"sequenceNumber": 2, "type": "ban", "teamId": "c9-lol", "draftable": "Ivern", "role": "Jungle"},
+        {"sequenceNumber": 3, "type": "ban", "teamId": "fly-lol", "draftable": "Vi", "role": "Jungle"},
+        {"sequenceNumber": 4, "type": "ban", "teamId": "c9-lol", "draftable": "Cassiopeia", "role": "Mid"},
+        {"sequenceNumber": 5, "type": "ban", "teamId": "fly-lol", "draftable": "Orianna", "role": "Mid"},
+        {"sequenceNumber": 6, "type": "ban", "teamId": "c9-lol", "draftable": "Kalista", "role": "Bot"},
+        {"sequenceNumber": 7, "type": "pick", "teamId": "fly-lol", "draftable": "Skarner", "role": "Jungle"},
+        {"sequenceNumber": 8, "type": "pick", "teamId": "c9-lol", "draftable": "Azir", "role": "Mid"},
+        {"sequenceNumber": 9, "type": "pick", "teamId": "c9-lol", "draftable": "Xin Zhao", "role": "Jungle"},
+        {"sequenceNumber": 10, "type": "pick", "teamId": "fly-lol", "draftable": "Varus", "role": "Bot"},
+        {"sequenceNumber": 11, "type": "pick", "teamId": "fly-lol", "draftable": "Rell", "role": "Support"},
+        {"sequenceNumber": 12, "type": "pick", "teamId": "c9-lol", "draftable": "Kai'Sa", "role": "Bot"},
+        {"sequenceNumber": 13, "type": "ban", "teamId": "c9-lol", "draftable": "Hwei", "role": "Mid"},
+        {"sequenceNumber": 14, "type": "ban", "teamId": "fly-lol", "draftable": "Rakan", "role": "Support"},
+        {"sequenceNumber": 15, "type": "ban", "teamId": "c9-lol", "draftable": "Renekton", "role": "Top"},
+        {"sequenceNumber": 16, "type": "ban", "teamId": "fly-lol", "draftable": "Gnar", "role": "Top"},
+        {"sequenceNumber": 17, "type": "pick", "teamId": "c9-lol", "draftable": "Alistar", "role": "Support"},
+        {"sequenceNumber": 18, "type": "pick", "teamId": "fly-lol", "draftable": "Syndra", "role": "Mid"},
+        {"sequenceNumber": 19, "type": "pick", "teamId": "fly-lol", "draftable": "Urgot", "role": "Top"},
+        {"sequenceNumber": 20, "type": "pick", "teamId": "c9-lol", "draftable": "K'Sante", "role": "Top"}
+      ],
+      "teamStats": {
+        "c9-lol": {
+          "side": "red",
+          "kills": 10,
+          "deaths": 15,
+          "goldAt10": 16050,
+          "goldAt15": 24720,
+          "goldDiffAt10": -540,
+          "goldDiffAt15": -1410,
+          "firstBlood": false,
+          "firstBloodTimeSec": null,
+          "firstBloodLane": "Top",
+          "junglePathStart": "Bot-to-Top",
+          "voidgrubs": 1,
+          "dragons": 2,
+          "heralds": 0,
+          "barons": 0,
+          "turrets": 4,
+          "visionScorePerMin": 3.21
+        },
+        "fly-lol": {
+          "side": "blue",
+          "kills": 15,
+          "deaths": 10,
+          "goldAt10": 16590,
+          "goldAt15": 26130,
+          "goldDiffAt10": 540,
+          "goldDiffAt15": 1410,
+          "firstBlood": true,
+          "firstBloodTimeSec": 268,
+          "firstBloodLane": "Top",
+          "junglePathStart": "Bot-to-Top",
+          "voidgrubs": 5,
+          "dragons": 3,
+          "heralds": 1,
+          "barons": 1,
+          "turrets": 9,
+          "visionScorePerMin": 3.58
+        }
+      },
+      "playerStats": [
+        {"playerId": "c9-top", "handle": "Thanatos", "teamId": "c9-lol", "role": "Top", "champion": "K'Sante", "kills": 2, "deaths": 4, "assists": 4, "csPerMin": 8.2, "damageShare": 0.17, "goldDiffAt15": -520},
+        {"playerId": "c9-jgl", "handle": "Blaber", "teamId": "c9-lol", "role": "Jungle", "champion": "Xin Zhao", "kills": 2, "deaths": 3, "assists": 6, "csPerMin": 6.0, "damageShare": 0.15, "goldDiffAt15": -410},
+        {"playerId": "c9-mid", "handle": "Loki", "teamId": "c9-lol", "role": "Mid", "champion": "Azir", "kills": 3, "deaths": 2, "assists": 5, "csPerMin": 9.3, "damageShare": 0.32, "goldDiffAt15": -120},
+        {"playerId": "c9-bot", "handle": "Zven", "teamId": "c9-lol", "role": "Bot", "champion": "Kai'Sa", "kills": 3, "deaths": 2, "assists": 4, "csPerMin": 9.5, "damageShare": 0.30, "goldDiffAt15": -280},
+        {"playerId": "c9-sup", "handle": "Vulcan", "teamId": "c9-lol", "role": "Support", "champion": "Alistar", "kills": 0, "deaths": 4, "assists": 8, "csPerMin": 1.1, "damageShare": 0.06, "goldDiffAt15": -80},
+        {"playerId": "fly-top", "handle": "Bwipo", "teamId": "fly-lol", "role": "Top", "champion": "Urgot", "kills": 5, "deaths": 2, "assists": 6, "csPerMin": 8.6, "damageShare": 0.25, "goldDiffAt15": 520},
+        {"playerId": "fly-jgl", "handle": "Inspired", "teamId": "fly-lol", "role": "Jungle", "champion": "Skarner", "kills": 2, "deaths": 2, "assists": 11, "csPerMin": 6.5, "damageShare": 0.14, "goldDiffAt15": 410},
+        {"playerId": "fly-mid", "handle": "Quad", "teamId": "fly-lol", "role": "Mid", "champion": "Syndra", "kills": 4, "deaths": 2, "assists": 7, "csPerMin": 9.1, "damageShare": 0.28, "goldDiffAt15": 120},
+        {"playerId": "fly-bot", "handle": "Massu", "teamId": "fly-lol", "role": "Bot", "champion": "Varus", "kills": 4, "deaths": 1, "assists": 8, "csPerMin": 9.6, "damageShare": 0.27, "goldDiffAt15": 280},
+        {"playerId": "fly-sup", "handle": "Busio", "teamId": "fly-lol", "role": "Support", "champion": "Rell", "kills": 0, "deaths": 3, "assists": 12, "csPerMin": 1.0, "damageShare": 0.06, "goldDiffAt15": 80}
+      ],
+      "events": [
+        {"gameTimeSec": 268, "type": "first-blood", "teamId": "fly-lol", "actor": "Inspired", "champion": "Skarner", "target": "Thanatos", "location": "Top-Lane", "winProbDelta": -5.3, "note": "Inspired finishes full Bot-to-Top clear into Skarner E wall-gank on K'Sante for First Blood."},
+        {"gameTimeSec": 388, "type": "voidgrubs-secured", "teamId": "fly-lol", "actor": "Inspired", "champion": "Skarner", "location": "Baron-Pit", "winProbDelta": -6.1, "note": "FlyQuest converts Top priority + Busio early river roam into 3/3 Voidgrubs at 06:28."},
+        {"gameTimeSec": 1580, "type": "baron-slain", "teamId": "fly-lol", "actor": "Quad", "champion": "Syndra", "location": "Baron-Pit", "winProbDelta": -10.8, "note": "Syndra Scatter the Weak interrupts Xin Zhao smite window; FLY secures Baron and closes at 37:20."}
+      ]
+    },
+    {
+      "gameId": "grid-lol-2026-lcs-c9-fly-02-g2",
+      "sequenceNumber": 2,
+      "mapName": "Summoner's Rift",
+      "durationSeconds": 1910,
+      "blueSideTeamId": "c9-lol",
+      "redSideTeamId": "fly-lol",
+      "winnerTeamId": "c9-lol",
+      "draftActions": [
+        {"sequenceNumber": 1, "type": "ban", "teamId": "c9-lol", "draftable": "Skarner", "role": "Jungle"},
+        {"sequenceNumber": 2, "type": "ban", "teamId": "fly-lol", "draftable": "Rumble", "role": "Top"},
+        {"sequenceNumber": 3, "type": "ban", "teamId": "c9-lol", "draftable": "Ivern", "role": "Jungle"},
+        {"sequenceNumber": 4, "type": "ban", "teamId": "fly-lol", "draftable": "Orianna", "role": "Mid"},
+        {"sequenceNumber": 5, "type": "ban", "teamId": "c9-lol", "draftable": "Urgot", "role": "Top"},
+        {"sequenceNumber": 6, "type": "ban", "teamId": "fly-lol", "draftable": "Vi", "role": "Jungle"},
+        {"sequenceNumber": 7, "type": "pick", "teamId": "c9-lol", "draftable": "Maokai", "role": "Jungle"},
+        {"sequenceNumber": 8, "type": "pick", "teamId": "fly-lol", "draftable": "Sejuani", "role": "Jungle"},
+        {"sequenceNumber": 9, "type": "pick", "teamId": "fly-lol", "draftable": "Syndra", "role": "Mid"},
+        {"sequenceNumber": 10, "type": "pick", "teamId": "c9-lol", "draftable": "Ashe", "role": "Bot"},
+        {"sequenceNumber": 11, "type": "pick", "teamId": "c9-lol", "draftable": "Rakan", "role": "Support"},
+        {"sequenceNumber": 12, "type": "pick", "teamId": "fly-lol", "draftable": "Kai'Sa", "role": "Bot"},
+        {"sequenceNumber": 13, "type": "ban", "teamId": "fly-lol", "draftable": "Gnar", "role": "Top"},
+        {"sequenceNumber": 14, "type": "ban", "teamId": "c9-lol", "draftable": "Rell", "role": "Support"},
+        {"sequenceNumber": 15, "type": "ban", "teamId": "fly-lol", "draftable": "Ahri", "role": "Mid"},
+        {"sequenceNumber": 16, "type": "ban", "teamId": "c9-lol", "draftable": "Renekton", "role": "Top"},
+        {"sequenceNumber": 17, "type": "pick", "teamId": "fly-lol", "draftable": "Aatrox", "role": "Top"},
+        {"sequenceNumber": 18, "type": "pick", "teamId": "c9-lol", "draftable": "Taliyah", "role": "Mid"},
+        {"sequenceNumber": 19, "type": "pick", "teamId": "c9-lol", "draftable": "Jax", "role": "Top"},
+        {"sequenceNumber": 20, "type": "pick", "teamId": "fly-lol", "draftable": "Nautilus", "role": "Support"}
+      ],
+      "teamStats": {
+        "c9-lol": {
+          "side": "blue",
+          "kills": 17,
+          "deaths": 7,
+          "goldAt10": 17110,
+          "goldAt15": 26780,
+          "goldDiffAt10": 880,
+          "goldDiffAt15": 2250,
+          "firstBlood": true,
+          "firstBloodTimeSec": 240,
+          "firstBloodLane": "Mid",
+          "junglePathStart": "Bot-to-Top",
+          "voidgrubs": 5,
+          "dragons": 3,
+          "heralds": 1,
+          "barons": 1,
+          "turrets": 9,
+          "visionScorePerMin": 3.51
+        },
+        "fly-lol": {
+          "side": "red",
+          "kills": 7,
+          "deaths": 17,
+          "goldAt10": 16230,
+          "goldAt15": 24530,
+          "goldDiffAt10": -880,
+          "goldDiffAt15": -2250,
+          "firstBlood": false,
+          "firstBloodTimeSec": null,
+          "firstBloodLane": "Mid",
+          "junglePathStart": "Bot-to-Top",
+          "voidgrubs": 1,
+          "dragons": 1,
+          "heralds": 0,
+          "barons": 0,
+          "turrets": 3,
+          "visionScorePerMin": 3.19
+        }
+      },
+      "playerStats": [
+        {"playerId": "c9-top", "handle": "Thanatos", "teamId": "c9-lol", "role": "Top", "champion": "Jax", "kills": 5, "deaths": 1, "assists": 6, "csPerMin": 9.1, "damageShare": 0.25, "goldDiffAt15": 760},
+        {"playerId": "c9-jgl", "handle": "Blaber", "teamId": "c9-lol", "role": "Jungle", "champion": "Maokai", "kills": 2, "deaths": 1, "assists": 13, "csPerMin": 6.3, "damageShare": 0.14, "goldDiffAt15": 540},
+        {"playerId": "c9-mid", "handle": "Loki", "teamId": "c9-lol", "role": "Mid", "champion": "Taliyah", "kills": 6, "deaths": 2, "assists": 8, "csPerMin": 9.0, "damageShare": 0.30, "goldDiffAt15": 610},
+        {"playerId": "c9-bot", "handle": "Zven", "teamId": "c9-lol", "role": "Bot", "champion": "Ashe", "kills": 4, "deaths": 1, "assists": 10, "csPerMin": 9.2, "damageShare": 0.25, "goldDiffAt15": 280},
+        {"playerId": "c9-sup", "handle": "Vulcan", "teamId": "c9-lol", "role": "Support", "champion": "Rakan", "kills": 0, "deaths": 2, "assists": 15, "csPerMin": 1.1, "damageShare": 0.06, "goldDiffAt15": 60},
+        {"playerId": "fly-top", "handle": "Bwipo", "teamId": "fly-lol", "role": "Top", "champion": "Aatrox", "kills": 2, "deaths": 4, "assists": 2, "csPerMin": 8.0, "damageShare": 0.21, "goldDiffAt15": -760},
+        {"playerId": "fly-jgl", "handle": "Inspired", "teamId": "fly-lol", "role": "Jungle", "champion": "Sejuani", "kills": 1, "deaths": 3, "assists": 5, "csPerMin": 5.7, "damageShare": 0.12, "goldDiffAt15": -540},
+        {"playerId": "fly-mid", "handle": "Quad", "teamId": "fly-lol", "role": "Mid", "champion": "Syndra", "kills": 2, "deaths": 4, "assists": 3, "csPerMin": 8.5, "damageShare": 0.29, "goldDiffAt15": -610},
+        {"playerId": "fly-bot", "handle": "Massu", "teamId": "fly-lol", "role": "Bot", "champion": "Kai'Sa", "kills": 2, "deaths": 2, "assists": 2, "csPerMin": 9.0, "damageShare": 0.31, "goldDiffAt15": -280},
+        {"playerId": "fly-sup", "handle": "Busio", "teamId": "fly-lol", "role": "Support", "champion": "Nautilus", "kills": 0, "deaths": 4, "assists": 5, "csPerMin": 1.0, "damageShare": 0.07, "goldDiffAt15": -60}
+      ],
+      "events": [
+        {"gameTimeSec": 240, "type": "first-blood", "teamId": "c9-lol", "actor": "Loki", "champion": "Taliyah", "target": "Quad", "location": "Mid-Lane", "winProbDelta": 5.8, "note": "Maokai Twisted Advance into Taliyah Seismic Shove punishes Syndra over-extension without Cleanse."},
+        {"gameTimeSec": 870, "type": "rift-herald-play", "teamId": "c9-lol", "actor": "Thanatos", "champion": "Jax", "location": "Top-T2", "winProbDelta": 8.2, "note": "C9 mirrors Inspired's topside pathing and cracks Top T2 via Herald push while Ashe Arrow stops FLY recall."}
+      ]
+    }
+  ]
+}

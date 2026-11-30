@@ -1,0 +1,15 @@
+Esports coaches have less than sixty seconds between playoff games to adjust draft bans, counter an opponent's signature strategy, and brief their roster. Yet official match telemetry arrives as massive GRID JSON files that take analysts hours to unpack. That is why we built StratForge C9 for the Cloud9 and JetBrains Sky's The Limit Hackathon.
+
+Let me show you how it works on League of Legends and VALORANT series. When you open StratForge C9, you land in a calm executive workbench built around three steps: load GRID telemetry, simulate live drafts, and generate scouting briefs and VOD reviews.
+
+Here we have the League of Legends playoffs preset for Cloud9 versus Team Liquid. Our live win-probability gauge updates immediately using an auditable log-odds model. You never have to guess why the number shifts. Every point breaks down into side bias, patch strength, active synergy combos, direct counters, role coverage, and opponent comfort denial pulled from GRID history.
+
+Watch what happens when I click our top AI counter-pick, Taliyah, to punish Tristana. She locks into Cloud9's draft immediately, the win-probability gauge climbs, and hovering any champion pill highlights every connected synergy and counter across the board.
+
+Now let's open the Automated Scouting Report. Across all loaded GRID games, StratForge C9 flags Team Liquid's Top-to-Bot jungle pathing tendency, ranks Must-Ban priorities, maps every player's pool, and builds Cloud9's counter game plan. One click downloads the complete brief as Markdown or JSON.
+
+Switch the top toggle to VALORANT, and the workbench shifts to VCT Americas telemetry for Cloud9 versus Sentinels, tracking pistol win rates, aggressive force-buy conversions, and A-site attack skews.
+
+In Coach Q&A and VOD Review, every tactical answer cites exact GRID series, maps, and minute-second timestamps with zero hallucination. Custom scrim uploads and full GRID schema diagnostics stay cleanly organized inside our upload modal and Inspector Drawer.
+
+StratForge C9 turns raw GRID telemetry into stage-ready coaching decisions in seconds. Thanks for watching.
